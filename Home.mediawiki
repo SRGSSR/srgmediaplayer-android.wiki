@@ -1,0 +1,13 @@
+SPA Team links
+
+{|
+|Android||iOS||TP
+|-
+||[]
+||
+* [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 SRF Beta]
+* [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 SRF Nightly]
+||
+
+|}
+
