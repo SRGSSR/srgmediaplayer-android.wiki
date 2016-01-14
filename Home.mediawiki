@@ -5,14 +5,14 @@
 |-
 ||
 * SRF: [https://rink.hockeyapp.net/apps/aa103288c81337e3983066a4c3326fb5 Nightly] [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 Beta]
-* [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 SWI Nightly]
-[https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 SWI Beta]
-* [https://rink.hockeyapp.net/apps/7357ff153310d8be72244400c4089fdd RTS Nightly]
-[https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 RTS Beta]
-* [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 RSI Nightly]
-[https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 RSI Beta]
-* [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec RTR Nightly]
-[https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 RTR Beta]
+* SWI: [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 Nightly]
+[https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 Beta]
+* RTS: [https://rink.hockeyapp.net/apps/7357ff153310d8be72244400c4089fdd Nightly]
+[https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 Beta]
+* RSI: [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 Nightly]
+[https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 Beta]
+* RTR: [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec Nightly]
+[https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
 ||
 * [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 SRF Beta]
 * [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 SRF Nightly]
