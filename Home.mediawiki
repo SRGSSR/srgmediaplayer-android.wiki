@@ -1,4 +1,4 @@
-SPA Team links
+<a name="mobile">SPA Team links</a>
 
 {|
 |Android||iOS||TP
