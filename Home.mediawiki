@@ -5,6 +5,10 @@ SPA Team links
 |-
 ||
 * [https://rink.hockeyapp.net/apps/aa103288c81337e3983066a4c3326fb5 SRF Nightly]
+* [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 SWI Nightly]
+* [https://rink.hockeyapp.net/apps/7357ff153310d8be72244400c4089fdd RTS Nightly]
+* [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 RSI Nightly]
+* [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec RTR Nightly]
 ||
 * [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 SRF Beta]
 * [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 SRF Nightly]
