@@ -22,3 +22,8 @@ SPA Team links
 ||
 [http://jass-staging.herokuapp.com/ JASS Staging]
 |}
+
+[https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Less+Simple+Smoke+Test+for+Mobile+Apps Smoke tests]
+
+[http://www.srfcdn.ch/developer-docs/integrationlayer/api/public/assetGroup_detail.html Il doc]
+
