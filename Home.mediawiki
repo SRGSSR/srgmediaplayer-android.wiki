@@ -19,6 +19,8 @@
 
 |}
 
+[https://srfmmz.atlassian.net/wiki/download/attachments/27000839/PlayRTSAppLinks.png QRCode for betas iOS and Android]
+
 {||
 ||
 [http://jass-prod.herokuapp.com/ JASS Prod]
@@ -29,4 +31,3 @@
 [https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Less+Simple+Smoke+Test+for+Mobile+Apps Smoke tests]
 
 [http://www.srfcdn.ch/developer-docs/integrationlayer/api/public/assetGroup_detail.html Il doc]
-
