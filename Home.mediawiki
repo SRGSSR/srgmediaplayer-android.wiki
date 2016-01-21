@@ -8,7 +8,7 @@
 * SWI: [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 Ntly] [https://rink.hockeyapp.net/apps/6f2a8714f7ea8092664e445bb72f1c83 Beta]
 * RTS: [https://rink.hockeyapp.net/apps/7357ff153310d8be72244400c4089fdd Ntly] [https://rink.hockeyapp.net/apps/c7c0218dda966b26824fc33257f2745a Beta]
 * RSI: [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 Ntly] [https://rink.hockeyapp.net/apps/ae2690613a76113a7b9f706900878d5c Beta]
- * RTR: [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec Ntly]
+* RTR: [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec Ntly] [https://rink.hockeyapp.net/apps/4c397a06c65faf665aebd6608f92717d]
 ||
 * SRF: [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 Ntly] [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 Beta]
 * RTS: [https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 Beta]
