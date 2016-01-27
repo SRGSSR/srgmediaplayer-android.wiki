@@ -21,6 +21,8 @@
 
 [https://srfmmz.atlassian.net/wiki/download/attachments/27000839/PlayRTSAppLinks.png QR Codes for all Play Mobile betas]
 
+[https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Mobile+App+Status Mobile App Status]
+
 {||
 ||
 [http://jass-prod.herokuapp.com/ JASS Prod]
