@@ -16,7 +16,11 @@
 * RSI: 
 * RTR: [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
 ||
-
+* SRF: [http://srgplayer-srf.stage.srf.ch/ Stage] [http://srf.ch/play/tv Production]
+* RTS: [http://srgplayer-rts.stage.srf.ch/ Stage] [http://rts.ch/play/tv Production]
+* SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
+* RSI: [http://srgplayer-rsi.stage.srf.ch/ Stage] [http://rsi.ch/play/tv Production]
+* RTR: [http://srgplayer-rtr.stage.srf.ch/ Stage] [http://www.rtr.ch/play/tv Production]
 |}
 
 [https://srfmmz.atlassian.net/wiki/download/attachments/27000839/PlayRTSAppLinks.png QR Codes for all Play Mobile betas]
