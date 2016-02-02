@@ -1,6 +1,8 @@
-# Android Layout
+# Mobile app redesign
 * SPA-2286 | Use the new drawer layout
 * SPA-2258 | UX Not optimal in phone landscape and tablets / cells are too tall
+* Material Design (from Android)
+* Tabs / "Home screen", Gradients, Transparency ?
 
 # Segment data
 * SPA-2293 | Cannot seek to segment for some videos
