@@ -34,4 +34,4 @@
 
 [http://www.srfcdn.ch/developer-docs/integrationlayer/api/public/assetGroup_detail.html Il doc]
 
-PendingDiscussions
+[[Pending Workshop Discussions]]
