@@ -40,4 +40,4 @@
 
 [http://www.srfcdn.ch/developer-docs/integrationlayer/api/public/assetGroup_detail.html Il doc]
 
-[[Pending Workshop Discussions]]
+[https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Integrationlayer+Contract+V2.0 Il 2.0]
