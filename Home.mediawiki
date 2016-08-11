@@ -25,6 +25,7 @@
 * SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
 * RSI: [http://srgplayer-rsi.stage.srf.ch/ Stage] [http://rsi.ch/play/tv Production]
 * RTR: [http://srgplayer-rtr.stage.srf.ch/ Stage] [http://www.rtr.ch/play/tv Production]
+* POC DRM: [http://test.tp.srgssr.ch/samples/pocDrmLive test tp]
 |}
 
 
