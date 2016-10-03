@@ -46,4 +46,4 @@
 
 [https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Integrationlayer+Contract+V2.0 Il 2.0]
 
-"Start Play RTS Android": intent://#Intent;package=ch.rts.player;end
+"Start Play RTS Android":intent://#Intent;package=ch.rts.player;end
