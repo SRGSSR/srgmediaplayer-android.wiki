@@ -1,7 +1,7 @@
 <a name="mobile">SPA Team links</a>
 
 {|
-|Android||iOS||Portal
+|Android||iOS||iOS 2.0||Portal
 |-
 ||
 * SRF: [https://rink.hockeyapp.net/apps/aa103288c81337e3983066a4c3326fb5 Ntly] [https://rink.hockeyapp.net/apps/27cd2f38447f66c2142076d286eeff01 Beta]
@@ -19,6 +19,8 @@
 * RSI: [https://rink.hockeyapp.net/apps/8a10480d8cff1f4d7c9606529fe56aca Ntly] [https://rink.hockeyapp.net/apps/68fbfd32f36c92ffa34aeaa697670e43 Beta]
 * RTR: [https://rink.hockeyapp.net/apps/b0c3fcc5f429a38cc9b5f677c1ce5fea Ntly] [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
 * POC DRM: [https://rink.hockeyapp.net/apps/2039736cb8b34759aa9c4ff923b09052 Ntly]
+||
+* SWI: [https://rink.hockeyapp.net/apps/5f8983a2120e43279442928a523e2141 Ntly] [https://rink.hockeyapp.net/apps/a92ec79c173d4f6595bef27130c7bfea Beta]
 ||
 * SRF: [http://srgplayer-srf.stage.srf.ch/ Stage] [http://srf.ch/play/tv Production]
 * RTS: [http://srgplayer-rts.stage.srf.ch/ Stage] [http://rts.ch/play/tv Production]
