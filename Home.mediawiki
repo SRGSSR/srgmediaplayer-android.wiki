@@ -12,6 +12,7 @@
 * POC DRM: [https://rink.hockeyapp.net/apps/8f4ea9cc6eee46709b99ca3af0a6c7a5 Ntly]
 * [https://rink.hockeyapp.net/apps/314785ad94ebbae30a802a8a1eadf3df Core Lib Demo]
 * [https://rink.hockeyapp.net/apps/7e0d226ca5e54e95bf6abe3cf18e83c1 IL Lib Demo]
+* [https://rink.hockeyapp.net/apps/5c5c054e0ca44353905c1788c4ceb8ef SSR Demo]
 ||
 * SRF: [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 Ntly] [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 Beta]
 * RTS: [https://rink.hockeyapp.net/apps/daf34cb44c549e86af93dd7ef38c66ef Ntly] [https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 Beta]
