@@ -21,6 +21,10 @@
 * RTR: [https://rink.hockeyapp.net/apps/b0c3fcc5f429a38cc9b5f677c1ce5fea Ntly] [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
 * POC DRM: [https://rink.hockeyapp.net/apps/2039736cb8b34759aa9c4ff923b09052 Ntly]
 <br/>
+* SRF ++: [https://rink.hockeyapp.net/apps/b1af722fee1a44e5a8f13147aae915a2 Ntly] [https://rink.hockeyapp.net/apps/e9c94d4a187744f9ad1bf0a9113caee6 Beta]
+* RTS ++: [https://rink.hockeyapp.net/apps/4514e2f99ac14f9d98da0cfe2e11e141 Ntly] [https://rink.hockeyapp.net/apps/f445b731877a4462bee14ca5ba1e231c Beta]
+* RSI ++: [https://rink.hockeyapp.net/apps/f6a9df8079334efeb5471a7acb595832 Ntly] [https://rink.hockeyapp.net/apps/d3c2c27734fb4b36bdaa861e2dca2bf0 Beta]
+* RTR ++: [https://rink.hockeyapp.net/apps/e4ec5e80d98a43869e3fc75033ac0415 Ntly] [https://rink.hockeyapp.net/apps/75509c610cad4f3fa2e346576c155b7c Beta]
 * SWI ++: [https://rink.hockeyapp.net/apps/5f8983a2120e43279442928a523e2141 Ntly] [https://rink.hockeyapp.net/apps/a92ec79c173d4f6595bef27130c7bfea Beta]
 ||
 * SRF: [http://srgplayer-srf.stage.srf.ch/ Stage] [http://srf.ch/play/tv Production]
