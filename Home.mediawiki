@@ -33,6 +33,12 @@
 * RSI: [http://srgplayer-rsi.stage.srf.ch/ Stage] [http://rsi.ch/play/tv Production]
 * RTR: [http://srgplayer-rtr.stage.srf.ch/ Stage] [http://www.rtr.ch/play/tv Production]
 * POC DRM: [http://test.tp.srgssr.ch/samples/pocDrmLive test tp] [https://docs.google.com/presentation/d/1nfVdiM66MLimJR_Ftsn8QHYXyXG82QQoMAGoRaE2EPQ/edit#slide=id.p slides]
+|-
+||
+* [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
+||
+* [https://rink.hockeyapp.net/apps/7bf489539f6e44739133ae456c41dc2c Letterbox Demo]
+||
 |}
 
 
