@@ -59,4 +59,4 @@
 
 [https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Integrationlayer+Contract+V2.0 Il 2.0]
 
-[https://crowdin.com/project/play-srg translations]
+[https://crowdin.com/project/play-srg translations on crowdin]
