@@ -5,39 +5,34 @@
 |-
 ||
 * SRF: [https://rink.hockeyapp.net/apps/aa103288c81337e3983066a4c3326fb5 Ntly] [https://rink.hockeyapp.net/apps/27cd2f38447f66c2142076d286eeff01 Beta]
-* SWI: [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 Ntly] [https://rink.hockeyapp.net/apps/6f2a8714f7ea8092664e445bb72f1c83 Beta]
 * RTS: [https://rink.hockeyapp.net/apps/7357ff153310d8be72244400c4089fdd Ntly] [https://rink.hockeyapp.net/apps/c7c0218dda966b26824fc33257f2745a Beta]
 * RSI: [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 Ntly] [https://rink.hockeyapp.net/apps/ae2690613a76113a7b9f706900878d5c Beta]
 * RTR: [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec Ntly] [https://rink.hockeyapp.net/apps/4c397a06c65faf665aebd6608f92717d Beta]
+* SWI: [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 Ntly] [https://rink.hockeyapp.net/apps/6f2a8714f7ea8092664e445bb72f1c83 Beta]
 * POC DRM: [https://rink.hockeyapp.net/apps/8f4ea9cc6eee46709b99ca3af0a6c7a5 Ntly]
 * [https://rink.hockeyapp.net/apps/314785ad94ebbae30a802a8a1eadf3df Core Lib Demo]
 * [https://rink.hockeyapp.net/apps/7e0d226ca5e54e95bf6abe3cf18e83c1 IL Lib Demo]
 * [https://rink.hockeyapp.net/apps/5c5c054e0ca44353905c1788c4ceb8ef SSR Demo]
 ||
-* SRF: [https://rink.hockeyapp.net/apps/25d5be4e9afabaa66f09ce29dfef7c78 Ntly] [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 Beta]
-* RTS: [https://rink.hockeyapp.net/apps/daf34cb44c549e86af93dd7ef38c66ef Ntly] [https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 Beta]
-* SWI: [https://rink.hockeyapp.net/apps/3cb7465dd0e1951317bf32725c5da091 Ntly] [https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 Beta]
-* RSI: [https://rink.hockeyapp.net/apps/8a10480d8cff1f4d7c9606529fe56aca Ntly] [https://rink.hockeyapp.net/apps/68fbfd32f36c92ffa34aeaa697670e43 Beta]
-* RTR: [https://rink.hockeyapp.net/apps/b0c3fcc5f429a38cc9b5f677c1ce5fea Ntly] [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
+* SRF: [https://rink.hockeyapp.net/apps/b1af722fee1a44e5a8f13147aae915a2 Ntly] [https://rink.hockeyapp.net/apps/a06d9c60a8c2b39ca3e5fde71d893163 Beta]
+* RTS: [https://rink.hockeyapp.net/apps/4514e2f99ac14f9d98da0cfe2e11e141 Ntly] [https://rink.hockeyapp.net/apps/698caa6373fccde060425131561f31d1 Beta]
+* RSI: [https://rink.hockeyapp.net/apps/f6a9df8079334efeb5471a7acb595832 Ntly] [https://rink.hockeyapp.net/apps/68fbfd32f36c92ffa34aeaa697670e43 Beta]
+* RTR: [https://rink.hockeyapp.net/apps/e4ec5e80d98a43869e3fc75033ac0415 Ntly] [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
+* SWI: [https://rink.hockeyapp.net/apps/5f8983a2120e43279442928a523e2141 Ntly] [https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 Beta]
 * POC DRM: [https://rink.hockeyapp.net/apps/2039736cb8b34759aa9c4ff923b09052 Ntly]
-<br/>
-* SRF ++: [https://rink.hockeyapp.net/apps/b1af722fee1a44e5a8f13147aae915a2 Ntly] [https://rink.hockeyapp.net/apps/e9c94d4a187744f9ad1bf0a9113caee6 Beta]
-* RTS ++: [https://rink.hockeyapp.net/apps/4514e2f99ac14f9d98da0cfe2e11e141 Ntly] [https://rink.hockeyapp.net/apps/f445b731877a4462bee14ca5ba1e231c Beta]
-* RSI ++: [https://rink.hockeyapp.net/apps/f6a9df8079334efeb5471a7acb595832 Ntly] [https://rink.hockeyapp.net/apps/d3c2c27734fb4b36bdaa861e2dca2bf0 Beta]
-* RTR ++: [https://rink.hockeyapp.net/apps/e4ec5e80d98a43869e3fc75033ac0415 Ntly] [https://rink.hockeyapp.net/apps/75509c610cad4f3fa2e346576c155b7c Beta]
-* SWI ++: [https://rink.hockeyapp.net/apps/5f8983a2120e43279442928a523e2141 Ntly] [https://rink.hockeyapp.net/apps/a92ec79c173d4f6595bef27130c7bfea Beta]
 ||
 * SRF: [http://srgplayer-srf.stage.srf.ch/ Stage] [http://srf.ch/play/tv Production]
 * RTS: [http://srgplayer-rts.stage.srf.ch/ Stage] [http://rts.ch/play/tv Production]
-* SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
 * RSI: [http://srgplayer-rsi.stage.srf.ch/ Stage] [http://rsi.ch/play/tv Production]
 * RTR: [http://srgplayer-rtr.stage.srf.ch/ Stage] [http://www.rtr.ch/play/tv Production]
+* SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
 * POC DRM: [http://test.tp.srgssr.ch/samples/pocDrmLive test tp] [https://docs.google.com/presentation/d/1nfVdiM66MLimJR_Ftsn8QHYXyXG82QQoMAGoRaE2EPQ/edit#slide=id.p slides]
 |-
 ||
 * [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
 ||
 * [https://rink.hockeyapp.net/apps/7bf489539f6e44739133ae456c41dc2c Letterbox Demo]
+* [https://rink.hockeyapp.net/apps/fed0d464bba34c35bbb051f9f517a9d6 Letterbox Ntly]
 ||
 |}
 
