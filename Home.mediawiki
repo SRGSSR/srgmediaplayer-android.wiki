@@ -1,6 +1,9 @@
 <a name="mobile">SPA Team links</a>
 
-Marketing: [https://tinyurl.com/srgplay Beta only] [https://tinyurl.com/srgletterbox Letterbox]
+Marketing: 
+{| 
+|[https://tinyurl.com/srgplay Beta only]||[https://tinyurl.com/srgletterbox Letterbox] 
+|}
 {|
 |Android||iOS (9.0 or later)||Portal
 |-
