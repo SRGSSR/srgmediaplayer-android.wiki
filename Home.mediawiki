@@ -1,5 +1,6 @@
 <a name="mobile">SPA Team links</a>
 
+[https://tinyurl.com/srgplay Beta only]
 {|
 |Android||iOS (9.0 or later)||Portal
 |-
