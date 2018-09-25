@@ -34,6 +34,7 @@
 |-
 ||
 * [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
+* [https://rink.hockeyapp.net/apps/2063c2aac7ee4972a557944e79bce525 Letterbox Ntly]
 ||
 * [https://rink.hockeyapp.net/apps/7bf489539f6e44739133ae456c41dc2c Letterbox Demo]
 * [https://rink.hockeyapp.net/apps/fed0d464bba34c35bbb051f9f517a9d6 Letterbox Ntly]
@@ -55,13 +56,6 @@
 [https://srfmmz.atlassian.net/wiki/download/attachments/27000839/PlayRTSAppLinks.png QR Codes for all Play Mobile betas]
 
 [https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Mobile+App+Status Mobile App Status]
-
-{||
-||
-[http://jass-prod.herokuapp.com/ JASS Prod]
-||
-[http://jass-staging.herokuapp.com/ JASS Staging]
-|}
 
 [https://srfmmz.atlassian.net/wiki/display/SRGPLAY/Less+Simple+Smoke+Test+for+Mobile+Apps Smoke tests]
 
