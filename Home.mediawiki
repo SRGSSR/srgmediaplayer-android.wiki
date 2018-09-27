@@ -41,12 +41,6 @@
 ||
 |-
 ||
-* [https://rink.hockeyapp.net/apps/d7fab6a64fa24c91a64a866379455bd2 SRG DRM Demo]
-||
-* [https://rink.hockeyapp.net/apps/f78521a39fac488997f1611595997761 SRG DRM Demo]
-||
-|-
-||
 ||
 * [https://rink.hockeyapp.net/apps/13cd3fae0acd46138c2e2bbf20d016c2 Letterbox Design]
 ||
