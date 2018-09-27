@@ -36,8 +36,8 @@
 * [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
 * [https://rink.hockeyapp.net/apps/2063c2aac7ee4972a557944e79bce525 Letterbox Ntly]
 ||
-* [https://rink.hockeyapp.net/apps/7bf489539f6e44739133ae456c41dc2c Letterbox Demo]
-* [https://rink.hockeyapp.net/apps/fed0d464bba34c35bbb051f9f517a9d6 Letterbox Ntly]
+* [https://rink.hockeyapp.net/apps/c72531951c104acc8af964d5549ba795 Letterbox Demo]
+* [https://rink.hockeyapp.net/apps/42c96e5458174f3dbb786c3462ca6209 Letterbox Ntly]
 ||
 |-
 ||
