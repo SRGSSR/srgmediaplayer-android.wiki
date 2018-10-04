@@ -13,7 +13,6 @@
 * RSI: [https://rink.hockeyapp.net/apps/ada219b3556835de10e6998067945a93 Ntly] [https://rink.hockeyapp.net/apps/ae2690613a76113a7b9f706900878d5c Beta]
 * RTR: [https://rink.hockeyapp.net/apps/f6c1a8e0b1623716a2b157dc960711ec Ntly] [https://rink.hockeyapp.net/apps/4c397a06c65faf665aebd6608f92717d Beta]
 * SWI: [https://rink.hockeyapp.net/apps/441191691c1fdf3e8d6f29b8a55171d6 Ntly] [https://rink.hockeyapp.net/apps/6f2a8714f7ea8092664e445bb72f1c83 Beta]
-* POC DRM: [https://rink.hockeyapp.net/apps/8f4ea9cc6eee46709b99ca3af0a6c7a5 Ntly]
 * [https://rink.hockeyapp.net/apps/314785ad94ebbae30a802a8a1eadf3df Core Lib Demo]
 * [https://rink.hockeyapp.net/apps/7e0d226ca5e54e95bf6abe3cf18e83c1 IL Lib Demo]
 * [https://rink.hockeyapp.net/apps/5c5c054e0ca44353905c1788c4ceb8ef SSR Demo]
@@ -23,14 +22,12 @@
 * RSI: [https://rink.hockeyapp.net/apps/f6a9df8079334efeb5471a7acb595832 Ntly] [https://rink.hockeyapp.net/apps/68fbfd32f36c92ffa34aeaa697670e43 Beta]
 * RTR: [https://rink.hockeyapp.net/apps/e4ec5e80d98a43869e3fc75033ac0415 Ntly] [https://rink.hockeyapp.net/apps/0a0dbc4411ac5501d0f7b3897d8c7f48 Beta]
 * SWI: [https://rink.hockeyapp.net/apps/5f8983a2120e43279442928a523e2141 Ntly] [https://rink.hockeyapp.net/apps/7fc939e7b7adc29f548100c026d0b727 Beta]
-* POC DRM: [https://rink.hockeyapp.net/apps/2039736cb8b34759aa9c4ff923b09052 Ntly]
 ||
 * SRF: [http://srgplayer-srf.stage.srf.ch/ Stage] [http://srf.ch/play/tv Production]
 * RTS: [http://srgplayer-rts.stage.srf.ch/ Stage] [http://rts.ch/play/tv Production]
 * RSI: [http://srgplayer-rsi.stage.srf.ch/ Stage] [http://rsi.ch/play/tv Production]
 * RTR: [http://srgplayer-rtr.stage.srf.ch/ Stage] [http://www.rtr.ch/play/tv Production]
 * SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
-* POC DRM: [http://test.tp.srgssr.ch/samples/pocDrmLive test tp] [https://docs.google.com/presentation/d/1nfVdiM66MLimJR_Ftsn8QHYXyXG82QQoMAGoRaE2EPQ/edit#slide=id.p slides]
 |-
 ||
 * [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
