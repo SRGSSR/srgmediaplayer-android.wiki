@@ -5,7 +5,7 @@
 |[https://tinyurl.com/srgplay Beta only]||[https://tinyurl.com/srgletterbox Letterbox] 
 |}
 {|
-|Android||iOS (9.0 or later)||Portal
+|Android||iOS (9.0 or later)||Web
 |-
 ||
 * SRF: [https://rink.hockeyapp.net/apps/aa103288c81337e3983066a4c3326fb5 Ntly] [https://rink.hockeyapp.net/apps/27cd2f38447f66c2142076d286eeff01 Beta]
@@ -36,6 +36,7 @@
 * [https://rink.hockeyapp.net/apps/c72531951c104acc8af964d5549ba795 Letterbox Demo]
 * [https://rink.hockeyapp.net/apps/42c96e5458174f3dbb786c3462ca6209 Letterbox Ntly]
 ||
+* [https://srgssr.github.io/srgletterbox-playground Letterbox Playground]
 |-
 ||
 ||
