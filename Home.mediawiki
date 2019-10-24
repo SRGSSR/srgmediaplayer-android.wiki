@@ -30,18 +30,13 @@
 * SWI: [http://srgplayer-swi.stage.srf.ch/ Stage] [http://play.swissinfo.ch/play/tv Production]
 |-
 ||
-* [https://rink.hockeyapp.net/apps/5fd3007f99fb4f59a0a774e2775be8c3 Letterbox Demo]
-* [https://rink.hockeyapp.net/apps/2063c2aac7ee4972a557944e79bce525 Letterbox Ntly]
+* [https://install.appcenter.ms/orgs/RTS-Organization/apps/SRG-Letterbox-Demo-1 Letterbox Demo]
+* [https://install.appcenter.ms/orgs/RTS-Organization/apps/SRGLetterbox-Demo-Nightly Letterbox Ntly]
 ||
-* [https://rink.hockeyapp.net/apps/c72531951c104acc8af964d5549ba795 Letterbox Demo]
-* [https://rink.hockeyapp.net/apps/42c96e5458174f3dbb786c3462ca6209 Letterbox Ntly]
+* [https://install.appcenter.ms/orgs/RTS-Organization/apps/SRG-Letterbox-Demo Letterbox Demo]
+* [https://install.appcenter.ms/orgs/RTS-Organization/apps/SRG-Letterbox-Demo-Nightly Letterbox Ntly]
 ||
 * [https://srgssr.github.io/srgletterbox-playground Letterbox Playground]
-|-
-||
-||
-* [https://rink.hockeyapp.net/apps/13cd3fae0acd46138c2e2bbf20d016c2 Letterbox Design]
-||
 |}
 
 
