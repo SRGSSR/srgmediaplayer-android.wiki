@@ -13,9 +13,6 @@
 * RSI: [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RSI-Nightly Ntly] [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RSI Beta]
 * RTR: [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RTR-Nightly Ntly] [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RTR Beta]
 * SWI: [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-SWI-Nightly Ntly] [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-SWI Beta]
-* [https://rink.hockeyapp.net/apps/314785ad94ebbae30a802a8a1eadf3df Core Lib Demo]
-* [https://rink.hockeyapp.net/apps/7e0d226ca5e54e95bf6abe3cf18e83c1 IL Lib Demo]
-* [https://rink.hockeyapp.net/apps/5c5c054e0ca44353905c1788c4ceb8ef SSR Demo]
 ||
 * SRF: [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-SRF-Nightly-1  Ntly] [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-SRF-Beta Beta]
 * RTS: [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RTS-Nightly-1 Ntly] [https://install.appcenter.ms/orgs/RTS-Organization/apps/Play-RTS-Beta Beta]
